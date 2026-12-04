@@ -71,8 +71,6 @@ O projeto pode ser hospedado em um serviço de sites estáticos que permita seu 
 - Interações e navegação: `js/main.js`.
 - Fotografias principais: `assets/images/`.
 
-O CSS mantém a ordem das regras da versão 39 para preservar a aparência aprovada. As três imagens de fundo das especialidades ainda são carregadas por URLs do Pexels; é necessário acesso à internet para exibi-las. As imagens principais já estão incluídas localmente.
-
 ## Autoria e direitos
 
 **Design e desenvolvimento:** Kauane Rabuske.
